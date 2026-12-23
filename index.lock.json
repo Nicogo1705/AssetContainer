@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T13:39:24.1712133+00:00",
+  "generatedAt": "2026-12-23T13:17:13.9292517+00:00",
   "assets": [
     {
       "id": "com.nicogo.alphabet-textures",
@@ -59,10 +59,6 @@
       "stars": 0,
       "forks": 0,
       "starsSnapshots": [
-        {
-          "date": "2026-11-22",
-          "stars": 0
-        },
         {
           "date": "2026-11-23",
           "stars": 0
@@ -173,6 +169,10 @@
         },
         {
           "date": "2026-12-22",
+          "stars": 0
+        },
+        {
+          "date": "2026-12-23",
           "stars": 0
         }
       ],
@@ -463,7 +463,7 @@
       ],
       "validationStatus": "ok",
       "validationMessages": [],
-      "lastValidatedAt": "2026-12-22T13:39:24.1712133+00:00"
+      "lastValidatedAt": "2026-12-23T13:17:13.9292517+00:00"
     },
     {
       "id": "com.nicogo.avalonia-ui",
@@ -500,10 +500,6 @@
       "stars": 3,
       "forks": 0,
       "starsSnapshots": [
-        {
-          "date": "2026-11-22",
-          "stars": 3
-        },
         {
           "date": "2026-11-23",
           "stars": 3
@@ -614,6 +610,10 @@
         },
         {
           "date": "2026-12-22",
+          "stars": 3
+        },
+        {
+          "date": "2026-12-23",
           "stars": 3
         }
       ],
@@ -808,7 +808,7 @@
       ],
       "validationStatus": "ok",
       "validationMessages": [],
-      "lastValidatedAt": "2026-12-22T13:39:24.1712133+00:00"
+      "lastValidatedAt": "2026-12-23T13:17:13.9292517+00:00"
     },
     {
       "id": "com.nicogo.dependency-injection",
@@ -843,10 +843,6 @@
       "stars": 1,
       "forks": 0,
       "starsSnapshots": [
-        {
-          "date": "2026-11-22",
-          "stars": 1
-        },
         {
           "date": "2026-11-23",
           "stars": 1
@@ -957,6 +953,10 @@
         },
         {
           "date": "2026-12-22",
+          "stars": 1
+        },
+        {
+          "date": "2026-12-23",
           "stars": 1
         }
       ],
@@ -1035,7 +1035,7 @@
       ],
       "validationStatus": "ok",
       "validationMessages": [],
-      "lastValidatedAt": "2026-12-22T13:39:24.1712133+00:00"
+      "lastValidatedAt": "2026-12-23T13:17:13.9292517+00:00"
     },
     {
       "id": "com.nicogo.grass",
@@ -1076,10 +1076,6 @@
       "stars": 4,
       "forks": 1,
       "starsSnapshots": [
-        {
-          "date": "2026-11-22",
-          "stars": 4
-        },
         {
           "date": "2026-11-23",
           "stars": 4
@@ -1190,6 +1186,10 @@
         },
         {
           "date": "2026-12-22",
+          "stars": 4
+        },
+        {
+          "date": "2026-12-23",
           "stars": 4
         }
       ],
@@ -1296,7 +1296,7 @@
       ],
       "validationStatus": "ok",
       "validationMessages": [],
-      "lastValidatedAt": "2026-12-22T13:39:24.1712133+00:00"
+      "lastValidatedAt": "2026-12-23T13:17:13.9292517+00:00"
     },
     {
       "id": "com.nicogo.marching-cube-compute-shader",
@@ -1342,10 +1342,6 @@
       "stars": 14,
       "forks": 2,
       "starsSnapshots": [
-        {
-          "date": "2026-11-22",
-          "stars": 14
-        },
         {
           "date": "2026-11-23",
           "stars": 14
@@ -1456,6 +1452,10 @@
         },
         {
           "date": "2026-12-22",
+          "stars": 14
+        },
+        {
+          "date": "2026-12-23",
           "stars": 14
         }
       ],
@@ -1582,7 +1582,7 @@
       ],
       "validationStatus": "ok",
       "validationMessages": [],
-      "lastValidatedAt": "2026-12-22T13:39:24.1712133+00:00"
+      "lastValidatedAt": "2026-12-23T13:17:13.9292517+00:00"
     },
     {
       "id": "com.nicogo.number-textures",
@@ -1625,10 +1625,6 @@
       "stars": 0,
       "forks": 0,
       "starsSnapshots": [
-        {
-          "date": "2026-11-22",
-          "stars": 0
-        },
         {
           "date": "2026-11-23",
           "stars": 0
@@ -1739,6 +1735,10 @@
         },
         {
           "date": "2026-12-22",
+          "stars": 0
+        },
+        {
+          "date": "2026-12-23",
           "stars": 0
         }
       ],
@@ -1901,7 +1901,7 @@
       ],
       "validationStatus": "ok",
       "validationMessages": [],
-      "lastValidatedAt": "2026-12-22T13:39:24.1712133+00:00"
+      "lastValidatedAt": "2026-12-23T13:17:13.9292517+00:00"
     },
     {
       "id": "com.nicogo.placeholder-textures",
@@ -1945,10 +1945,6 @@
       "stars": 0,
       "forks": 0,
       "starsSnapshots": [
-        {
-          "date": "2026-11-22",
-          "stars": 0
-        },
         {
           "date": "2026-11-23",
           "stars": 0
@@ -2059,6 +2055,10 @@
         },
         {
           "date": "2026-12-22",
+          "stars": 0
+        },
+        {
+          "date": "2026-12-23",
           "stars": 0
         }
       ],
@@ -2221,7 +2221,7 @@
       ],
       "validationStatus": "ok",
       "validationMessages": [],
-      "lastValidatedAt": "2026-12-22T13:39:24.1712133+00:00"
+      "lastValidatedAt": "2026-12-23T13:17:13.9292517+00:00"
     },
     {
       "id": "com.nicogo.procedural-sky",
@@ -2263,10 +2263,6 @@
       "stars": 0,
       "forks": 0,
       "starsSnapshots": [
-        {
-          "date": "2026-11-22",
-          "stars": 0
-        },
         {
           "date": "2026-11-23",
           "stars": 0
@@ -2377,6 +2373,10 @@
         },
         {
           "date": "2026-12-22",
+          "stars": 0
+        },
+        {
+          "date": "2026-12-23",
           "stars": 0
         }
       ],
@@ -2463,7 +2463,7 @@
       ],
       "validationStatus": "ok",
       "validationMessages": [],
-      "lastValidatedAt": "2026-12-22T13:39:24.1712133+00:00"
+      "lastValidatedAt": "2026-12-23T13:17:13.9292517+00:00"
     },
     {
       "id": "com.nicogo.voxel-gi",
@@ -2508,10 +2508,6 @@
       "stars": 1,
       "forks": 0,
       "starsSnapshots": [
-        {
-          "date": "2026-11-22",
-          "stars": 1
-        },
         {
           "date": "2026-11-23",
           "stars": 1
@@ -2623,6 +2619,10 @@
         {
           "date": "2026-12-22",
           "stars": 1
+        },
+        {
+          "date": "2026-12-23",
+          "stars": 1
         }
       ],
       "addedAt": "2026-08-29T19:34:32+02:00",
@@ -2678,7 +2678,7 @@
       "certified": [],
       "validationStatus": "ok",
       "validationMessages": [],
-      "lastValidatedAt": "2026-12-22T13:39:24.1712133+00:00"
+      "lastValidatedAt": "2026-12-23T13:17:13.9292517+00:00"
     }
   ]
 }
